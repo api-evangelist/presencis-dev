@@ -64,5 +64,179 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Presencis Global API Platform is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://presencis.dev/
+Presencis Global API Platform provides a global platform for mission‑critical execution, offering five Enterprise OS suites, live APIs, agent tooling, OEM & Embedded solutions, EU/US ledgers, and applied research & development. It hosts a comprehensive API library, technical papers, formal verification ledgers, and a developer console for scoped API keys and access management.
+
+**Areas:** APIs · Enterprise OS · OEM · Identity · Verification · Governance
+
+## Presencis Global API Platform on APIs.io
+
+Everything profiled for Presencis Global API Platform is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/presencis-dev/](https://apis.io/providers/presencis-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (37)
+
+- [Presencis Global API Platform Admin API](https://apis.io/apis/presencis-dev/presencis-dev-admin-api/) — The Admin API from Presencis Global API Platform, for admin.
+- [Presencis Global API Platform Agent API](https://apis.io/apis/presencis-dev/presencis-dev-agent-api/) — The Agent API from Presencis Global API Platform, for agent.
+- [Presencis Global API Platform Assurance API](https://apis.io/apis/presencis-dev/presencis-dev-assurance-api/) — The Assurance API from Presencis Global API Platform, for assurance.
+- [Presencis Global API Platform Attestation API](https://apis.io/apis/presencis-dev/presencis-dev-attestation-api/) — The Attestation API from Presencis Global API Platform, for attestation.
+- [Presencis Global API Platform Catalog API](https://apis.io/apis/presencis-dev/presencis-dev-catalog-api/) — The Catalog API from Presencis Global API Platform, for catalog.
+- [Presencis Global API Platform Causal API](https://apis.io/apis/presencis-dev/presencis-dev-causal-api/) — The Causal API from Presencis Global API Platform, for causal.
+- [Presencis Global API Platform Clinical API](https://apis.io/apis/presencis-dev/presencis-dev-clinical-api/) — The Clinical API from Presencis Global API Platform, for clinical.
+- [Presencis Global API Platform Commerce API](https://apis.io/apis/presencis-dev/presencis-dev-commerce-api/) — The Commerce API from Presencis Global API Platform, for commerce.
+- [Presencis Global API Platform Compute API](https://apis.io/apis/presencis-dev/presencis-dev-compute-api/) — The Compute API from Presencis Global API Platform, for compute.
+- [Presencis Global API Platform Corporate API](https://apis.io/apis/presencis-dev/presencis-dev-corporate-api/) — The Corporate API from Presencis Global API Platform, for corporate.
+- [Presencis Global API Platform Custody API](https://apis.io/apis/presencis-dev/presencis-dev-custody-api/) — The Custody API from Presencis Global API Platform, for custody.
+- [Presencis Global API Platform Finance API](https://apis.io/apis/presencis-dev/presencis-dev-finance-api/) — The Finance API from Presencis Global API Platform, for finance.
+- [Presencis Global API Platform Governance API](https://apis.io/apis/presencis-dev/presencis-dev-governance-api/) — The Governance API from Presencis Global API Platform, for governance.
+- [Presencis Global API Platform Health API](https://apis.io/apis/presencis-dev/presencis-dev-health-api/) — The Health API from Presencis Global API Platform, for health.
+- [Presencis Global API Platform Industrial API](https://apis.io/apis/presencis-dev/presencis-dev-industrial-api/) — The Industrial API from Presencis Global API Platform, for industrial.
+- [Presencis Global API Platform Keys API](https://apis.io/apis/presencis-dev/presencis-dev-keys-api/) — The Keys API from Presencis Global API Platform, for keys.
+- [Presencis Global API Platform Knowledge API](https://apis.io/apis/presencis-dev/presencis-dev-knowledge-api/) — The Knowledge API from Presencis Global API Platform, for knowledge.
+- [Presencis Global API Platform Llms.txt API](https://apis.io/apis/presencis-dev/presencis-dev-llms-txt-api/) — The Llms.txt API from Presencis Global API Platform, for llms.txt.
+- [Presencis Global API Platform Mandates API](https://apis.io/apis/presencis-dev/presencis-dev-mandates-api/) — The Mandates API from Presencis Global API Platform, for mandates.
+- [Presencis Global API Platform Openapi.json API](https://apis.io/apis/presencis-dev/presencis-dev-openapi-json-api/) — The Openapi.json API from Presencis Global API Platform, for openapi.json.
+- [Presencis Global API Platform Policy API](https://apis.io/apis/presencis-dev/presencis-dev-policy-api/) — The Policy API from Presencis Global API Platform, for policy.
+- [Presencis Global API Platform Presencis Global API Platform API](https://apis.io/apis/presencis-dev/presencis-dev-presencis-global-api-platform-api/) — The Presencis Global API Platform API from Presencis Global API Platform, for presencis global api platform.
+- [Presencis Global API Platform Privacy API](https://apis.io/apis/presencis-dev/presencis-dev-privacy-api/) — The Privacy API from Presencis Global API Platform, for privacy.
+- [Presencis Global API Platform Procurement API](https://apis.io/apis/presencis-dev/presencis-dev-procurement-api/) — The Procurement API from Presencis Global API Platform, for procurement.
+- [Presencis Global API Platform Provenance API](https://apis.io/apis/presencis-dev/presencis-dev-provenance-api/) — The Provenance API from Presencis Global API Platform, for provenance.
+- [Presencis Global API Platform Regulatory API](https://apis.io/apis/presencis-dev/presencis-dev-regulatory-api/) — The Regulatory API from Presencis Global API Platform, for regulatory.
+- [Presencis Global API Platform Release API](https://apis.io/apis/presencis-dev/presencis-dev-release-api/) — The Release API from Presencis Global API Platform, for release.
+- [Presencis Global API Platform Robots.txt API](https://apis.io/apis/presencis-dev/presencis-dev-robots-txt-api/) — The Robots.txt API from Presencis Global API Platform, for robots.txt.
+- [Presencis Global API Platform Safety API](https://apis.io/apis/presencis-dev/presencis-dev-safety-api/) — The Safety API from Presencis Global API Platform, for safety.
+- [Presencis Global API Platform Sandbox API](https://apis.io/apis/presencis-dev/presencis-dev-sandbox-api/) — The Sandbox API from Presencis Global API Platform, for sandbox.
+- [Presencis Global API Platform Security API](https://apis.io/apis/presencis-dev/presencis-dev-security-api/) — The Security API from Presencis Global API Platform, for security.
+- [Presencis Global API Platform Sovereignty API](https://apis.io/apis/presencis-dev/presencis-dev-sovereignty-api/) — The Sovereignty API from Presencis Global API Platform, for sovereignty.
+- [Presencis Global API Platform Supply Chain API](https://apis.io/apis/presencis-dev/presencis-dev-supply-chain-api/) — The Supply Chain API from Presencis Global API Platform, for supply chain.
+- [Presencis Global API Platform Verify API](https://apis.io/apis/presencis-dev/presencis-dev-verify-api/) — The Verify API from Presencis Global API Platform, for verify.
+- [Presencis Global API Platform Vsbom API](https://apis.io/apis/presencis-dev/presencis-dev-vsbom-api/) — The Vsbom API from Presencis Global API Platform, for vsbom.
+- [Presencis Global API Platform .well Known API](https://apis.io/apis/presencis-dev/presencis-dev-well-known-api/) — The .well Known API from Presencis Global API Platform, for .well known.
+- [Presencis Global API Platform Whoami API](https://apis.io/apis/presencis-dev/presencis-dev-whoami-api/) — The Whoami API from Presencis Global API Platform, for whoami.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Presencis Global API Platform Agentic Access](https://apis.io/agentic-access/presencis-dev/presencis-dev-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PublicSandboxMeteredReceipt](https://apis.io/schemas/presencis-dev/presencis-dev-public-sandbox-metered-receipt/)
+- [TestBillingMeteredReceipt](https://apis.io/schemas/presencis-dev/presencis-dev-test-billing-metered-receipt/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Presencis Dev Context](https://apis.io/jsonld/presencis-dev/presencis-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Presencis Global API Platform API Rules](https://apis.io/rules/presencis-dev/presencis-dev-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Presencis Global API Platform Authentication](https://apis.io/security/presencis-dev/presencis-dev-authentication/)
+- [Presencis Global API Platform Domain Security](https://apis.io/security/presencis-dev/presencis-dev-domain-security/)
+- [Presencis Global API Platform Trust Center](https://apis.io/security/presencis-dev/presencis-dev-trust-center/)
+- [Presencis Global API Platform Vulnerability Disclosure](https://apis.io/security/presencis-dev/presencis-dev-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://presencis.dev/)
+- [Documentation](https://presencis.dev/docs/)
+- [API reference](https://presencis.dev/apis/)
+- [Pricing](https://presencis.dev/apis/#pricing)
+- [Support](https://presencis.dev/support/)
+- [Security](https://presencis.dev/security/)
+- [Compliance](https://presencis.dev/security/)
+- [Terms of service](https://presencis.dev/legal/terms/)
+- [Privacy policy](https://presencis.dev/legal/privacy/)
+- [GitHub](https://github.com/Presencis-com)
+- [Status](https://status.presencis.dev/)
+
+## API Evangelist rating
+
+**Kin Score 60.6** — strong · rubric 0.47.0 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 63.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 48.9 |
+
+**Agent readiness 45.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | yes |
+| Credential Identity API | na |
+| OpenAPI Self Served | documented (partial credit) |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 36.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/presencis-dev/](https://apis.io/providers/presencis-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Presencis Global API Platform: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/presencis-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
